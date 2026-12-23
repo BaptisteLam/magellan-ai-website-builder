@@ -1,0 +1,344 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Sandpack White Label - Hide all branding */
+.sandpack-container,
+.sandpack-white-label {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.sandpack-container .sp-wrapper,
+.sandpack-container .sp-layout,
+.sandpack-container .sp-stack,
+.sandpack-container .sp-preview-container,
+.sandpack-container .sp-preview,
+.sandpack-container .sp-preview-iframe {
+  width: 100% !important;
+  height: 100% !important;
+  border: none !important;
+  border-radius: 0 !important;
+}
+
+/* Hide Sandpack controls and branding */
+.sandpack-container .sp-preview-actions,
+.sandpack-container .sp-navigator,
+.sandpack-container [class*="sp-button"],
+.sandpack-container .sp-loading,
+.sandpack-container button[title="Open in CodeSandbox"] {
+  display: none !important;
+}
+
+/* Style error overlay */
+.sandpack-container .sp-overlay {
+  background: hsl(var(--background)) !important;
+  color: hsl(var(--foreground)) !important;
+}
+
+.sandpack-container .sp-error-message {
+  font-family: inherit !important;
+  padding: 1rem !important;
+}
+
+/* Trinity Studio Design System - Professional & Innovative
+All colors MUST be HSL for design consistency.
+*/
+
+@layer base {
+  :root {
+    /* Trinity Brand Colors */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 0%;
+    
+    /* Magellan Brand Colors */
+    --magellan-cyan: 187 97% 38%;       /* #03A5C0 - Primary cyan */
+    --magellan-cyan-light: 187 97% 48%; /* Lighter cyan for hover */
+    --magellan-cyan-dark: 187 97% 28%;  /* Darker cyan */
+    --magellan-black: 0 0% 0%;          /* Black for text/icons */
+    --magellan-gray: 0 0% 45%;          /* Gray for muted text */
+    
+    /* Core Design Tokens - Using Magellan Cyan (#03A5C0) as only accent */
+    --primary: 187 97% 38%;              /* Magellan cyan #03A5C0 */
+    --primary-foreground: 0 0% 100%;     /* White text on cyan */
+    --primary-light: 187 97% 48%;        /* Lighter cyan for hover */
+    
+    --secondary: 0 0% 97%;               /* Light gray backgrounds */
+    --secondary-foreground: 0 0% 15%;    /* Dark text */
+    
+    --accent: 187 97% 38%;               /* Magellan cyan accent */
+    --accent-foreground: 0 0% 100%;      /* White text */
+    
+    --muted: 0 0% 96%;                   /* Neutral subtle backgrounds */
+    --muted-foreground: 0 0% 40%;        /* Neutral muted text */
+    
+    --card: 0 0% 100%;                   /* Pure white cards */
+    --card-foreground: 0 0% 0%;          /* Black text */
+    --card-border: 0 0% 90%;             /* Neutral card borders */
+    
+    --border: 0 0% 90%;                  /* Neutral borders */
+    --input: 0 0% 95%;                   /* Neutral input backgrounds */
+    --ring: 187 97% 38%;                 /* Focus rings - Magellan cyan */
+    
+    /* Popover and Dialog */
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 0%;
+    
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Design System Variables */
+    --radius: 1rem;                      /* Rounded corners */
+    --radius-xl: 1.5rem;                 /* Extra rounded for cards */
+    
+    /* Magellan Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(187 97% 38%) 0%, hsl(187 97% 55%) 100%);
+    --gradient-soft: linear-gradient(180deg, hsl(var(--background)) 0%, hsl(187 97% 95%) 100%);
+    
+    /* Magellan Shadows */
+    --shadow-trinity: 0 10px 40px -10px hsl(187 97% 38% / 0.25);
+    --shadow-card: 0 4px 20px -4px hsl(187 97% 38% / 0.15);
+    --shadow-button: 0 4px 12px -2px hsl(187 97% 38% / 0.3);
+    
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 0 0% 26%;
+
+    --sidebar-primary: 187 97% 38%;
+
+    --sidebar-primary-foreground: 0 0% 100%;
+
+    --sidebar-accent: 0 0% 96%;
+
+    --sidebar-accent-foreground: 0 0% 10%;
+
+    --sidebar-border: 0 0% 91%;
+
+    --sidebar-ring: 187 97% 38%;
+  }
+
+  .dark {
+    /* Background global: neutral dark like ChatGPT */
+    --background: 0 0% 9%;
+    --foreground: 0 0% 98%;
+
+    /* Container/Panel/barre: slightly lighter neutral */
+    --card: 0 0% 13%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 0 0% 13%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 187 97% 38%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 65%;
+
+    --accent: 187 97% 38%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 20%;
+    --input: 0 0% 13%;
+    --ring: 187 97% 38%;
+    --sidebar-background: 0 0% 13%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 187 97% 38%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 18%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 0 0% 20%;
+    --sidebar-ring: 187 97% 38%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-poppins antialiased;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@layer components {
+  /* Trinity Animation Classes */
+  .fade-in {
+    animation: fadeIn 0.6s ease-out forwards;
+  }
+  
+  .animate-fade-in {
+    animation: fade-in-up 0.3s ease-out forwards;
+  }
+  
+  .slide-in-up {
+    animation: slideInUp 0.6s ease-out forwards;
+  }
+  
+  .hover-lift {
+    transition: var(--transition-smooth);
+  }
+  
+  .hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-card);
+  }
+  
+  /* Trinity Button Variants */
+  .btn-trinity-hero {
+    @apply bg-primary text-primary-foreground px-8 py-4 rounded-xl font-semibold;
+    background: linear-gradient(135deg, hsl(var(--trinity-blue)) 0%, hsl(186 100% 60%) 100%);
+    @apply transform transition-all duration-300;
+    @apply hover:scale-105 hover:shadow-lg;
+    box-shadow: var(--shadow-button);
+  }
+  
+  .btn-trinity-outline {
+    @apply border-2 border-primary text-primary px-6 py-3 rounded-xl font-semibold;
+    @apply hover:bg-trinity-blue-light hover:border-trinity-blue-light hover:text-white;
+    @apply transition-all duration-300;
+  }
+  
+  /* Trinity Card Component */
+  .trinity-card {
+    @apply bg-card border border-card-border rounded-xl p-6;
+    @apply hover-lift;
+    box-shadow: var(--shadow-card);
+  }
+  
+  .trinity-card-service {
+    @apply trinity-card;
+    @apply hover:border-trinity-blue-light/30 hover:shadow-lg;
+    transition: var(--transition-smooth);
+  }
+}
+
+@layer utilities {
+  /* Trinity Gradients */
+  .bg-gradient-hero {
+    background: var(--gradient-hero);
+  }
+  
+  .bg-gradient-soft {
+    background: var(--gradient-soft);
+  }
+  
+  /* Trinity Colors */
+  .text-trinity-blue {
+    color: hsl(var(--trinity-blue));
+  }
+  
+  .bg-trinity-blue {
+    background-color: hsl(var(--trinity-blue));
+  }
+  
+  .border-trinity-blue {
+    border-color: hsl(var(--trinity-blue));
+  }
+
+  /* Grid background pattern */
+  .bg-grid-pattern {
+    background-image: 
+      linear-gradient(to right, rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+    background-size: 80px 80px;
+  }
+
+  /* Slow pulse animations */
+  @keyframes pulse-slow {
+    0%, 100% {
+      opacity: 0.3;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 0.5;
+      transform: scale(1.1);
+    }
+  }
+
+  @keyframes pulse-slower {
+    0%, 100% {
+      opacity: 0.2;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 0.4;
+      transform: scale(1.15);
+    }
+  }
+
+  .animate-pulse-slow {
+    animation: pulse-slow 8s ease-in-out infinite;
+  }
+
+  .animate-pulse-slower {
+    animation: pulse-slower 12s ease-in-out infinite;
+  }
+
+  /* Loading animations */
+  @keyframes loadProgress {
+    from {
+      width: 0%;
+    }
+    to {
+      width: 100%;
+    }
+  }
+
+  @keyframes scroll-down {
+    from {
+      background-position: 0 0;
+    }
+    to {
+      background-position: 0 80px;
+    }
+  }
+
+  .animate-scroll-down {
+    animation: scroll-down 2s linear infinite;
+  }
+}

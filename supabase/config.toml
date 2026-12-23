@@ -1,0 +1,74 @@
+project_id = "rtnsjmlwbojvdqztdilc"
+
+# --- AI generation (VibeSDK) ---
+
+[functions.vibesdk-chat]
+verify_jwt = false # auth vérifiée dans le code (JWT utilisateur requis)
+
+[functions.vibesdk-usage]
+verify_jwt = true
+
+[functions.chat-only]
+verify_jwt = true
+
+[functions.generate-site]
+verify_jwt = true
+
+[functions.modify-site]
+verify_jwt = true
+
+[functions.unified-modify]
+verify_jwt = true
+
+[functions.memory]
+verify_jwt = true
+
+[functions.generate-project-name]
+verify_jwt = true
+
+[functions.generate-screenshot]
+verify_jwt = true
+
+# --- Publication / hébergement ---
+
+[functions.publish-project]
+verify_jwt = true
+
+[functions.publish-to-cloudflare]
+verify_jwt = true
+
+[functions.publish-to-netlify]
+verify_jwt = true
+
+[functions.worker-versions]
+verify_jwt = true
+
+[functions.get-cloudflare-analytics]
+verify_jwt = true
+
+[functions.check-cloudflare-config]
+verify_jwt = true
+
+# --- Domaines personnalisés ---
+
+[functions.add-custom-domain]
+verify_jwt = true
+
+[functions.setup-domain-proxy]
+verify_jwt = true
+
+[functions.domain-connect-discover]
+verify_jwt = true
+
+[functions.domain-connect-verify]
+verify_jwt = true
+
+# --- Facturation Stripe ---
+
+[functions.create-checkout-session]
+verify_jwt = true
+
+[functions.stripe-webhook]
+# Stripe appelle ce webhook sans JWT Supabase : la vérification se fait
+# via la signature stripe-signature dans le code.
+verify_jwt = false
