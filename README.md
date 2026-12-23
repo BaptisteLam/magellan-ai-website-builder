@@ -1,33 +1,33 @@
 # Magellan
 
-**Crée ton site web avec l'IA, en un prompt.**
+**Create your website with AI, from a single prompt.**
 
-[![Page d'accueil de Magellan](docs/screenshot.png)](https://magellanlabs.vercel.app)
+[![Magellan home page](docs/screenshot.png)](https://magellanlabs.vercel.app)
 
-**[Voir le site en ligne](https://magellanlabs.vercel.app)**
+**[View the live site](https://magellanlabs.vercel.app)**
 
-Magellan génère un site à partir d'une description en une phrase. On le modifie ensuite en discutant avec l'IA, puis on le publie.
+Magellan generates a website from a one-sentence description. You then edit it by chatting with the AI, and publish it.
 
-## Ce que contient le projet
+## Features
 
-- Génération et modification de sites par chat
-- Éditeur de code intégré (Monaco) et aperçu de session
-- Publication vers Cloudflare ou Netlify, avec domaine personnalisé
-- Paiement par Stripe
-- Comptes, tableau de bord et projets publics
+- Website generation and editing through chat
+- Built-in code editor (Monaco) and session preview
+- Publishing to Cloudflare or Netlify, with custom domains
+- Stripe payments
+- Accounts, dashboard and public projects
 
 ## Stack
 
 React 18 · TypeScript · Vite · Tailwind CSS · shadcn/ui · Supabase · Cloudflare · Stripe
 
-## Lancer en local
+## Run locally
 
 ```bash
 git clone https://github.com/BaptisteLam/magellan-ai-website-builder.git
 cd magellan-ai-website-builder
 npm install
-cp .env.example .env   # renseigner les clés Supabase et VibeSDK
+cp .env.example .env   # add your Supabase and VibeSDK keys
 npm run dev
 ```
 
-Les migrations de la base sont dans `supabase/migrations/`.
+Database migrations are in `supabase/migrations/`.
